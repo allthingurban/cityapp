@@ -1,0 +1,82 @@
+# ============================================================
+# ROOT-LEVEL CLUTTER
+# ============================================================
+/0
+/.Rhistory
+/geoserver_workspaces.tgz
+/pycityapp_*/
+/improvement_plan.txt
+
+# ============================================================
+# RUNTIME IPC DIRECTORIES (structure kept via .gitkeep)
+# ============================================================
+/data_from_browser/*
+!/data_from_browser/.gitkeep
+/data_to_client/*
+!/data_to_client/.gitkeep
+
+# ============================================================
+# GEOSERVER (structure kept via .gitkeep)
+# ============================================================
+/geoserver_data/**
+!/geoserver_data/**/.gitkeep
+/geoserver_workspaces/**
+!/geoserver_workspaces/**/.gitkeep
+
+# ============================================================
+# PYTHON VIRTUALENV (structure kept via .gitkeep)
+# ============================================================
+/pycityapp/*
+!/pycityapp/.gitkeep
+
+# ============================================================
+# SAVED RESULTS (structure kept via .gitkeep)
+# ============================================================
+/saved_results/**
+!/saved_results/.gitkeep
+!/saved_results/ldv_strategy/.gitkeep
+
+# ============================================================
+# WEBAPP
+# ============================================================
+webapp/node_modules/
+webapp/.env
+webapp/geoserver_data.zip
+webapp/public/download_file/
+
+# ============================================================
+# SCRIPTS — output / generated files
+# ============================================================
+scripts/**/*.pdf
+scripts/**/*.ps
+scripts/**/*.eps
+scripts/**/*.tif
+scripts/**/*.tif.aux.xml
+scripts/**/*.gpkg
+scripts/**/*.gpkg-shm
+scripts/**/*.gpkg-wal
+**/*.tgz
+**/*.tar
+scripts/temp/
+scripts/**/*.gz
+
+# ============================================================
+# SCRIPTS — runtime state files
+# ============================================================
+scripts/base/*.message
+scripts/**/temp_*
+scripts/**/temp
+scripts/shared/variables/last_launched
+scripts/shared/variables/launcher_run
+scripts/shared/variables/list
+scripts/shared/variables/request
+scripts/modules/module_4/state_lgd_code
+scripts/modules/module_2/temp_maps
+scripts/modules/module_1/temp_list
+scripts/modules/module_1a/temp_list
+
+# ============================================================
+# EDITOR SWAP / TEMP FILES
+# ============================================================
+**/.*.sw[a-z]
+**/*.kate-swp
